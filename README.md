@@ -1,6 +1,6 @@
 # Laode Sukri | 4Z3S TECHNOLOGY
 
-<img src="https://avatars.githubusercontent.com/u/253276668?v=4" width="120" alt="Avatar GitHub">
+
 
 **Software Architect & Full-Stack Developer**
 
