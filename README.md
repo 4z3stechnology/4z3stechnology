@@ -14,18 +14,23 @@ Merancang dan mengembangkan sistem informasi untuk pemerintahan, pendidikan, keu
 
 ## Portofolio pilihan
 
-| Proyek | Bidang | Informasi & akses |
-|---|---|---|
-| SIBASODARA | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-sibasodara) |
-| SICAKAP | Pemerintahan | [Detail](https://4z3stechnology.github.io/#project-sicakap) |
-| SIMSA | Pendidikan | [Detail](https://4z3stechnology.github.io/#project-simsa) |
-| SP2B 2.0 | Keuangan | [Detail](https://4z3stechnology.github.io/#project-sp2b) |
-| QR-SCHOOL | Pendidikan | [Detail & status domain](https://4z3stechnology.github.io/#project-qr-school) |
-| PWRI | Organisasi | [Detail](https://4z3stechnology.github.io/#project-pwri) |
-| LOLOYA ACADEMY | Pendidikan | [Detail](https://4z3stechnology.github.io/#project-loloya) |
-| DIADANAKU PRINTING | Bisnis | [Detail & status domain](https://4z3stechnology.github.io/#project-diadanaku) |
-| PORTAL SAKTI | Pemerintahan | [Detail](https://4z3stechnology.github.io/#project-portal-sakti) |
-| PPTQ IBNU ABBAS MUNA | Pendidikan | [Detail](https://4z3stechnology.github.io/#project-pptq) |
+| No. | Proyek | Bidang | Informasi & akses |
+|---:|---|---|---|
+| 01 | BERKAHANANDA | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-berkahananda) |
+| 02 | SERBUNIB | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-serbunib) |
+| 03 | BALITA | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-balita) |
+| 04 | PPTQ IBNU ABBAS MUNA | Pendidikan | [Detail & status domain](https://4z3stechnology.github.io/#project-pptq) |
+| 05 | QR-SCHOOL | Pendidikan | [Detail & status domain](https://4z3stechnology.github.io/#project-qr-school) |
+| 06 | SIBASODARA | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-sibasodara) |
+| 07 | APELSIAGA | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-apelsiaga) |
+| 08 | SEPEDA BARET | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-sepeda-baret) |
+| 09 | SICAKAP | Pemerintahan | [Detail & status domain](https://4z3stechnology.github.io/#project-sicakap) |
+| 10 | DIADANAKU PRINTING | Bisnis | [Detail & status domain](https://4z3stechnology.github.io/#project-diadanaku) |
+| 11 | LOLOYA ACADEMY | Pendidikan | [Detail & status domain](https://4z3stechnology.github.io/#project-loloya) |
+| 12 | SIMSA | Pendidikan | [Detail](https://4z3stechnology.github.io/#project-simsa) |
+| 13 | SP2B 2.0 | Keuangan | [Detail](https://4z3stechnology.github.io/#project-sp2b) |
+| 14 | PWRI | Organisasi | [Detail](https://4z3stechnology.github.io/#project-pwri) |
+| 15 | PORTAL SAKTI | Pemerintahan | [Detail](https://4z3stechnology.github.io/#project-portal-sakti) |
 
 Akses aplikasi dan dokumentasi mengikuti izin publikasi. Source code privat tidak dipublikasikan melalui portofolio.
 
